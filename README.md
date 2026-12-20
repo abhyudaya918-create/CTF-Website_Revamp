@@ -85,20 +85,12 @@ Because the build is a single HTML file, any static host works:
 - **GitHub Pages:** push `dist/index.html` to a `gh-pages` branch, or use a Pages workflow
 - **Netlify / Vercel:** import the repo with build command `npm run build` and output directory `dist`
  
-## Roadmap
- 
-- [ ] Connect the contact and enquiry forms to a backend or email service
-- [ ] Integrate a payment gateway for donations
-- [ ] Replace placeholder photography with real CTF photos
-- [ ] Move content into a CMS so the team can edit it
-- [ ] Accessibility and performance audit
- 
 ## Credits
  
-Designed in Google Stitch and built as part of an internship project for [your company name].
+Designed in Google Stitch and built as part of an internship project for Code Minors.
 Content and branding belong to Children Toy Foundation.
  
 ## License
  
-_Choose a license (e.g. MIT) or note that the content is used with the NGO's permission._
+To be chosen
  
