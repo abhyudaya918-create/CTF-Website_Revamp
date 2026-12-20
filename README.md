@@ -6,6 +6,8 @@ Built as a pro bono website rebuild and internship project. The designs were cre
  
 **Live prototype:** _add your link here_
  
+**Developer:** [Abhyudaya S. Raghuvanshi](https://github.com/abhyudaya918-create)
+
 ---
  
 ## Screens
